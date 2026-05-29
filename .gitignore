@@ -1,0 +1,50 @@
+# Credentials & secrets — NEVER commit these
+.env
+ecomm-449210-06680a16c9e3.json
+*.json
+main_credentials.py
+
+# Test / scratch scripts with org-specific logic
+ch_test.py
+test.py
+
+# Debug output files written by the pipeline
+*.csv
+*.xlsx
+*.log
+
+# Parquet data files
+*.parquet
+
+# Byte-compiled / cache
+__pycache__/*
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer metadata
+pip-log.txt
+pip-delete-this-directory.txt
